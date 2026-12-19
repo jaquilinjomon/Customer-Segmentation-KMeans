@@ -15,45 +15,6 @@ An interactive Streamlit web application based on the **Project 3 – ML Algorit
 - Provides targeted marketing recommendations.
 - Allows filtering customers and downloading the resulting CSV.
 
-## Run locally
-
-Requires Python 3.10 or newer.
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment:
-
-**Windows**
-```bash
-.venv\Scripts\activate
-```
-
-**macOS / Linux**
-```bash
-source .venv/bin/activate
-```
-
-Install dependencies and start the app:
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-The app will open in your browser, usually at `http://localhost:8501`.
-
-## Deploy from GitHub using Streamlit Community Cloud
-
-1. Create a new public GitHub repository.
-2. Upload `app.py`, `requirements.txt`, `README.md` and `.gitignore` from this folder.
-3. Visit [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub.
-4. Choose **Create app**, select your repository and branch, and set the main file path to `app.py`.
-5. Deploy.
-
-Streamlit Community Cloud installs packages from `requirements.txt` and runs `app.py`.
-
 ## Dataset and internet access
 
 The application fetches the Online Retail dataset from the UCI Machine Learning Repository at runtime using `ucimlrepo`. An internet connection is therefore required for the first load. Streamlit caching reduces repeated downloads during a session.
