@@ -124,8 +124,7 @@ with tab1:
     left, right = st.columns(2)
     with left:
         fig, ax = plt.subplots(figsize=(7, 4))
-        rfm[["Recency", "Frequency", "Spend"]].hist(ax=ax) if False else None
-        rfm["Recency"].hist(ax=ax, bins=30)
+        ax.hist(rfm["Recency"].dropna(), bins=30, edgecolor="white")
         ax.set_title("Distribution of Recency")
         ax.set_xlabel("Days since last purchase")
         ax.set_ylabel("Customers")
